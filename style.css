@@ -75,9 +75,11 @@ button:disabled {
 
 ul,
 ol {
+  width: fit-content;
   color: var(--subtext0);
   background-color: var(--base);
   border: 1px solid var(--mauve);
+  padding: 1em 2em;
 }
 
 /* Headings and text */
