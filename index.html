@@ -1,55 +1,103 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>cwbp registry</title>
+  <title>cwbp homepage</title>
   <link rel="stylesheet" type="text/css" href="style.css">
   <script data-goatcounter="https://wak6817.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+          async src="//gc.zgo.at/count.js"></script>
+  <style>
+    nav {
+      display: flex;
+      gap: 10px;
+    }
+
+    .navbar {
+      flex: 1;
+      text-align: center;
+      padding: 5px 10px;
+      border: 1px solid var(--mauve);
+      text-decoration: none;
+    }
+
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1em;
+    }
+
+    .panel {
+      flex: 1;
+      min-width: 0;
+      border: 1px solid var(--mauve);
+      padding: 1em;
+    }
+  </style>
 </head>
 <body>
   <header>
-    <h1>cwbp registry</h1>
+    <h1>cwbp homepage</h1>
   </header>
 
   <hr>
-  <main>
-    <div id="about-section">
+
+  <main class="row">
+    <div class="panel" id="about">
       <h2>about</h2>
 
       <pre>
-The cwbp registry is a collection
-of webrings; groups of websites
-that share something in common.
+cwbp (no caps) is a collection
+of webring software written using
+web technologies and C.
 
-Below, you can find webrings
-from different categories. Click
-on a ring to discover all websites
-connected to it.
+cwbp provides tools for creating,
+managing, and customizing webrings,
+with each subsystem and program
+serving its own purpose.
       </pre>
     </div>
 
-    <div id="registry-section">
-      <h2>registry</h2>
+    <div class="panel" id="features">
+      <h2>features</h2>
 
-      <ul id="registry">
-        <li>Ring 1</li>
-        <li>Ring 2</li>
-        <li>Ring 3</li>
-        <li>Ring 4</li>
+      <pre>
+cwbp only has one contributor (me)
+so features won't come very fast
+but I'm trying my best to update
+fast and get the roadmap done!
+
+The next thing I'll be working
+on is the webring button styler,
+stay tuned!
+      </pre>
+    </div>
+
+    <div class="panel" id="future">
+      <h2>future</h2>
+
+      <p>In the final version cwbp will have a..</p>
+
+      <ul>
+        <li>big registry</li>
+        <li>webring button styler</li>
+        <li>ring creator & hosting</li>
+        <li>webring banner styler</li>
+        <li>interactive webring support</li>
+        <li>own webring file format</li>
+        <li>own programming language</li>
       </ul>
     </div>
   </main>
 
   <hr>
+
   <footer>
-    <p>
-      Want your page on this registry?
-      Open a GitHub issue with the tag
-      <i>registry request</i>
-      <a href="https://github.com/wak6817/cwbp/issues/new">here</a>!
-    </p>
+    <nav>
+      <a class="navbar" href="https://github.com/wak6817/cwbp/">GitHub</a>
+      <a class="navbar" href="pages/registry.html">Registry</a>
+    </nav>
   </footer>
 </body>
 </html>
