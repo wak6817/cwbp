@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +7,7 @@
   <title>cwbp homepage</title>
   <link rel="stylesheet" type="text/css" href="style.css">
   <script data-goatcounter="https://wak6817.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
+          async src="//gc.zgo.at/count.js"></script>
   <style>
     nav {
       display: flex;
@@ -20,6 +21,19 @@
       border: 1px solid var(--mauve);
       text-decoration: none;
     }
+
+    .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1em;
+    }
+
+    .panel {
+      flex: 1;
+      min-width: 0;
+      border: 1px solid var(--mauve);
+      padding: 1em;
+    }
   </style>
 </head>
 <body>
@@ -28,8 +42,9 @@
   </header>
 
   <hr>
-  <main>
-    <div id="about">
+
+  <main class="row">
+    <div class="panel" id="about">
       <h2>about</h2>
 
       <pre>
@@ -44,7 +59,22 @@ serving its own purpose.
       </pre>
     </div>
 
-    <div id="future">
+    <div class="panel" id="features">
+      <h2>features</h2>
+
+      <pre>
+cwbp only has 1 contributer (me)
+so features won't come very fast
+but I'm trying my best to update
+fast and get the roadmap done!
+
+The next thing I'll be working
+on is the webring button styler,
+stay tuned!
+      </pre>
+    </div>
+
+    <div class="panel" id="future">
       <h2>future</h2>
 
       <p>In the last version cwbp will have a..</p>
@@ -62,6 +92,7 @@ serving its own purpose.
   </main>
 
   <hr>
+
   <footer>
     <nav>
       <a class="navbar" href="https://github.com/wak6817/cwbp/">GitHub</a>
