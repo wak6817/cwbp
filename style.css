@@ -42,6 +42,32 @@ body {
   font-family: "Times New Roman", Times, serif;
 }
 
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+.navbar {
+  flex: 1;
+  text-align: center;
+  padding: 5px 10px;
+  border: 1px solid var(--mauve);
+  text-decoration: none;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.panel {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--mauve);
+  padding: 1em;
+}
+
 main {
   flex: 1;
 }
